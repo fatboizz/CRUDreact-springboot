@@ -1,0 +1,22 @@
+# Java / Maven
+/demo/target/
+/demo/.mvn/wrapper/maven-wrapper.jar
+/demo/.mvn/wrapper/maven-wrapper.properties
+
+# Node / Vite
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
